@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "noghosthits",
+  "version": "${version}",
+  "name": "No Ghost Hits",
+  "description": "Reduce los golpes que se pierden por problemas de input del cliente (cooldown tras fallar y objetivo desactualizado).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "noghosthits.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
